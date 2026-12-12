@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# 사이트맵
+Sitemap: https://jpcoffee.co.kr/sitemap.xml
+
+# 네이버 검색 수집 정책 (Yeti)
+User-agent: Yeti
+Allow: /
+
+# 다음/카카오 검색 수집 정책 (Daumoa)
+User-agent: Daumoa
+Allow: /
