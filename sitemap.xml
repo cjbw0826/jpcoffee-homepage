@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jpcoffee.co.kr/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jpcoffee.co.kr/og-image.png</image:loc>
+      <image:title>제이프로젝트커피 컴퍼니</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jpcoffee.co.kr/cafe220volt.png</image:loc>
+      <image:title>춘천 랜드마크 카페드 220볼트 구축 현장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jpcoffee.co.kr/overhaul.png</image:loc>
+      <image:title>제이프로젝트커피 현장 설치 및 그라인더 정비</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jpcoffee.co.kr/equipment.png</image:loc>
+      <image:title>커피머신 공급 및 설치</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jpcoffee.co.kr/roaster.png</image:loc>
+      <image:title>기센 상업용 로스터기와 자체 로스팅 원두</image:title>
+    </image:image>
+  </url>
+</urlset>
