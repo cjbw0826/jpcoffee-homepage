@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jpcoffee.co.kr/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,11 @@
     </image:image>
     <image:image>
       <image:loc>https://jpcoffee.co.kr/cafe220volt.png</image:loc>
-      <image:title>춘천 랜드마크 카페드 220볼트 구축 현장</image:title>
+      <image:title>직접 운영하는 춘천 카페드 220볼트 매장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jpcoffee.co.kr/equipment_bar.jpg</image:loc>
+      <image:title>라마르조코 3그룹·말코닉 EK43·호시자키 풀 바 장비 설치</image:title>
     </image:image>
     <image:image>
       <image:loc>https://jpcoffee.co.kr/overhaul.png</image:loc>
